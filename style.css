@@ -1,0 +1,101 @@
+h1,h2,h3,h4,th{
+
+	color: blue;
+}
+
+body {
+background: url(bac.jpg);
+}
+
+img{
+
+	height: 150px;
+	width: 150px;
+	margin-right: 150px;
+}
+p{
+
+	color: red;
+	font-family: sans-serif;
+}
+
+.grid-container {
+
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	grid-gap: 10px;
+	padding: 20px;
+	border: 20px solid red;
+	margin: 20px;
+	grid-auto-columns: 20px;
+	grid-template: solidred;
+
+
+}
+
+.image {
+
+	grid-column: 1;
+}
+.text{
+
+	grid-column: 1;
+}
+
+.grid-item img{
+
+	width: 50%;
+	height: auto;
+
+}
+
+
+
+
+p,td,table border{
+	color: red;
+}
+h1,h2,h3,h4,th{
+	color: blue;
+	text-underline-offset: 20px;
+}
+tr{
+
+	size: 10;
+	color: red;
+}
+.Grid-Craft{
+
+display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	grid-gap: 10px;
+	padding: 20px;
+	border: 20px solid red;
+	margin: 20px;
+
+}
+
+.grid-item{
+padding: 10px;
+border: 10px solidblue;
+color: red;
+
+}
+
+.contact-form{
+
+	display: flex;
+	flex-direction: column;
+	width: 300px;
+	margin-left: 20px;
+	margin-bottom: 20px;
+}
+label{
+
+	color: red;
+}
+
+option{
+
+	color: darkgreen;
+}
